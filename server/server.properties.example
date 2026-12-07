@@ -1,0 +1,23 @@
+# VELTRIX Survival — safe pre-launch template
+# Keep whitelist enabled until staff have tested permissions and moderation.
+motd=\u00A75VELTRIX \u00A78| \u00A7fYour world. Your legacy.
+server-port=25565
+server-ip=
+max-players=30
+online-mode=true
+enforce-secure-profile=true
+white-list=true
+enforce-whitelist=true
+pvp=true
+difficulty=hard
+gamemode=survival
+force-gamemode=true
+spawn-protection=16
+view-distance=8
+simulation-distance=6
+allow-nether=true
+allow-flight=false
+enable-command-block=false
+enable-rcon=false
+enable-query=false
+sync-chunk-writes=true
