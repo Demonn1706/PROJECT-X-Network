@@ -17,7 +17,7 @@ import java.math.RoundingMode;
 
 public final class VeltrixCore extends JavaPlugin implements Listener {
 
-    private EconomyManager economy;
+    private EconomyManager economy;\n    private GameplayManager gameplay;\n\n    public EconomyManager getEconomyManager() { return economy; }
 
     private String color(String input) {
         return ChatColor.translateAlternateColorCodes('&', input == null ? "" : input);
