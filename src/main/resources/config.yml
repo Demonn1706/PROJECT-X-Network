@@ -1,0 +1,22 @@
+# VELTRIX Core configuration
+settings:
+  prefix: "&8[&5VELTRIX&8] &r"
+  spawn:
+    # Spawn is unset until an administrator runs /setspawn in-game.
+    world: ""
+    x: 0.0
+    y: 80.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+
+messages:
+  no-permission: "&cУ тебя нет прав на эту команду."
+  player-only: "&cЭту команду может выполнить только игрок."
+  spawn-not-set: "&cТочка спавна ещё не установлена."
+  spawn-world-missing: "&cМир спавна не загружен. Обратись к администрации."
+  teleported: "&aТы телепортирован на спавн."
+  spawn-set: "&aТочка спавна VELTRIX успешно установлена."
+  reloaded: "&aКонфигурация VeltrixCore перезагружена."
+  usage: "&7Использование: &f/veltrix [info|reload]"
+  info: "&7Ядро сервера: &dVeltrixCore &7| Версия: &f%version%"
