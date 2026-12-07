@@ -1,6 +1,6 @@
-# PROJECT X Resource Pack
+# VELTRIX Resource Pack
 
-Keep source assets and documentation here. The pack should have a consistent PROJECT X visual identity while remaining readable and accessible.
+Keep source assets and documentation here. The pack should have a consistent VELTRIX visual identity while remaining readable and accessible.
 
 Before release:
 - match the pack format to the selected Minecraft version;
