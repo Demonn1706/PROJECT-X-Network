@@ -22,7 +22,8 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public final class GameplayManager implements Listener, CommandExecutor {\n    private static final int MAX_HOMES = 3;
+public final class GameplayManager implements Listener, CommandExecutor {
+    private static final int MAX_HOMES = 3;
     private final VeltrixCore plugin;
     private final File file;
     private final YamlConfiguration data;
@@ -99,7 +100,8 @@ public final class GameplayManager implements Listener, CommandExecutor {\n    p
         String name = cmd.getName().toLowerCase(Locale.ROOT);
         Player p = player(sender); if (p == null) return true;
         switch (name) {
-            case "menu" -> openMenu(p);\n            case "rules" -> { send(p, "&dПравила VELTRIX:"); send(p, "&71. Запрещены читы, X-Ray и использование багов."); send(p, "&72. Запрещены оскорбления, спам и токсичное поведение."); send(p, "&73. Не мешай игре других игроков и уважай их постройки."); send(p, "&74. Запрещены дюпы, обман и вред серверу."); send(p, "&7Полный свод правил публикуется администрацией."); }
+            case "menu" -> openMenu(p);
+            case "rules" -> { send(p, "&dПравила VELTRIX:"); send(p, "&71. Запрещены читы, X-Ray и использование багов."); send(p, "&72. Запрещены оскорбления, спам и токсичное поведение."); send(p, "&73. Не мешай игре других игроков и уважай их постройки."); send(p, "&74. Запрещены дюпы, обман и вред серверу."); send(p, "&7Полный свод правил публикуется администрацией."); }
             case "sethome" -> {
                 String home = a.length == 0 ? "home" : a[0].toLowerCase(Locale.ROOT);
                 if (!home.matches("[a-z0-9_-]{1,16}")) { send(p, "&cИмя дома: 1–16 символов (латиница/цифры)."); return true; }
@@ -169,7 +171,10 @@ public final class GameplayManager implements Listener, CommandExecutor {\n    p
                 if (a.length != 1 || !a[0].equalsIgnoreCase("starter")) { send(p, "&eИспользование: /kit starter"); return true; }
                 String path = "kits.starter." + key(p);
                 if (data.getBoolean(path)) { send(p, "&cСтартовый набор уже получен."); return true; }
-                int freeSlots = 0;\n                for (ItemStack content : p.getInventory().getStorageContents()) if (content == null || content.getType().isAir()) freeSlots++;\n                if (freeSlots < 6) { send(p, "&cОсвободи минимум 6 слотов инвентаря."); return true; }\n                Map<Integer, ItemStack> items = new HashMap<>();
+                int freeSlots = 0;
+                for (ItemStack content : p.getInventory().getStorageContents()) if (content == null || content.getType().isAir()) freeSlots++;
+                if (freeSlots < 6) { send(p, "&cОсвободи минимум 6 слотов инвентаря."); return true; }
+                Map<Integer, ItemStack> items = new HashMap<>();
                 items.put(0, new ItemStack(Material.STONE_SWORD)); items.put(1, new ItemStack(Material.STONE_PICKAXE));
                 items.put(2, new ItemStack(Material.STONE_AXE)); items.put(3, new ItemStack(Material.STONE_SHOVEL));
                 items.put(4, new ItemStack(Material.BREAD, 16)); items.put(5, new ItemStack(Material.TORCH, 32));
