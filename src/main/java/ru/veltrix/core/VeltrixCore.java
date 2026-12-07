@@ -20,6 +20,7 @@ public final class VeltrixCore extends JavaPlugin implements Listener {
     private EconomyManager economy;
     private GameplayManager gameplay;
     private ClaimManager claims;
+    private ClanManager clans;
 
     public EconomyManager getEconomyManager() { return economy; }
 
@@ -42,6 +43,7 @@ public final class VeltrixCore extends JavaPlugin implements Listener {
         economy = new EconomyManager(this);
         gameplay = new GameplayManager(this);
         claims = new ClaimManager(this);
+        clans = new ClanManager(this);
         getServer().getPluginManager().registerEvents(this, this);
         getLogger().info("VeltrixCore enabled. VELTRIX Survival core is ready.");
     }
