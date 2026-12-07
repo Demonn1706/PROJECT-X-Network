@@ -1,6 +1,8 @@
 # Plugin policy
 
-Third-party plugin configuration templates belong in `configs/`. Custom VELTRIX code belongs in `VeltrixCore/`.
+The custom VELTRIX plugin is the root Gradle project, with Java sources in `src/main/java` and resources in `src/main/resources`. Its current name is `VeltrixCore`.
+
+Third-party plugin configuration templates belong in `configs/`.
 
 For every dependency, record:
 - official project/source URL;
@@ -10,4 +12,4 @@ For every dependency, record:
 - required dependencies;
 - configuration and migration notes.
 
-Never download plugin JAR files from unofficial mirrors or commit paid plugin files without permission. Do not assume compatibility until tested against the chosen server version.
+Never download plugin JAR files from unofficial mirrors or commit paid plugin files without permission. Do not assume compatibility until tested against Paper 26.3.
