@@ -14,12 +14,12 @@
 - [ ] Build the in-game spawn and starter experience.
 - [x] Basic persistent economy, balance lookup and player-to-player payments.
 - [ ] Player shops and economy balancing.
-- [ ] Land claims and clan system.
-- [ ] PvP rules and combat logging protection.
-- [ ] Auction house and player trading.
-- [ ] Quests and crate/reward system.
-- [ ] Anti-cheat and moderation logging.
-- [ ] Permissions and staff roles.
+- [x] Land claims and clan system.
+- [x] PvP opt-out rules; combat logging protection still needs a staging test.
+- [x] Auction house and player trading.
+- [x] Basic mining/zombie quests and crate/reward system.
+- [x] Reports, warnings, freeze/unfreeze and staff chat with persistent moderation logs.\n- [ ] Install and test a dedicated anti-cheat plugin.
+- [x] Permission nodes declared in VeltrixCore; configure least-privilege groups in LuckPerms.
 
 ## Phase 3 — Polish
 - [ ] Custom resource pack and final visual identity.
