@@ -11,8 +11,11 @@
 - [ ] Set online-mode=true and enforce-secure-profile=true.
 - [ ] Keep whitelist enabled during setup.
 - [ ] Configure server.properties from the example template.
-- [ ] Install only reviewed plugins with pinned versions.\n- [ ] Install GrimAC for anti-cheat and LuckPerms for permission groups; test on staging first.\n- [ ] Configure the backup plugin or host backups and verify an off-host copy.
-- [ ] Configure permission groups and staff roles using `docs/LUCKPERMS-SETUP.md`.\n- [ ] Set arena locations with `/arena set <name>` after building them.
+- [ ] Install only reviewed plugins with pinned versions.
+- [ ] Install GrimAC for anti-cheat and LuckPerms for permission groups; test on staging first.
+- [ ] Configure the backup plugin or host backups and verify an off-host copy.
+- [ ] Configure permission groups and staff roles using `docs/LUCKPERMS-SETUP.md`.
+- [ ] Set arena locations with `/arena set <name>` after building them.
 - [ ] Set spawn using /setspawn.
 - [ ] Configure backups and test a restore.
 - [ ] Test restart, crash recovery and update procedure.
