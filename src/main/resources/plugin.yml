@@ -70,6 +70,22 @@ commands:
     usage: /rules
 
 
+  claim:
+    description: Claim the current chunk for protection.
+    usage: /claim
+  unclaim:
+    description: Remove your claim from the current chunk.
+    usage: /unclaim
+  claiminfo:
+    description: Show information about the current claim.
+    usage: /claiminfo
+  trust:
+    description: Allow a player to build in your current claim.
+    usage: /trust <player>
+  untrust:
+    description: Revoke a player's access to your current claim.
+    usage: /untrust <player>
+
 permissions:
   veltrix.admin:
     description: Allows access to VELTRIX administrative commands.
@@ -82,5 +98,8 @@ permissions:
     default: op
   veltrix.economy.view-others:
     description: Allows staff to view another player's balance.
+    default: op
+  veltrix.claims.admin:
+    description: Allows staff to remove any player claim.
     default: op
 
