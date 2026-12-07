@@ -70,6 +70,9 @@ commands:
     usage: /rules
 
 
+  shop:
+    description: Open the VELTRIX item shop.
+    usage: /shop
   clan:
     description: Create and manage player clans.
     usage: /clan [create|invite|accept|leave|kick|info|disband]
