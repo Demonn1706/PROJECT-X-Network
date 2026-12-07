@@ -47,7 +47,7 @@ public final class ClaimManager implements Listener, CommandExecutor {
     }
     private boolean canBuild(String key, UUID id) {
         String owner = owner(key);
-        return owner == null || owner.equals(id.toString()) || trusted(key, id) || id.equals(plugin.getServer().getOfflinePlayer(owner).getUniqueId()) && false;
+        return owner == null || owner.equals(id.toString()) || trusted(key, id);
     }
     private void save() {
         try { plugin.getDataFolder().mkdirs(); data.save(file); }
