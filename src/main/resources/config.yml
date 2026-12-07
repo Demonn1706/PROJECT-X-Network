@@ -10,6 +10,10 @@ settings:
     yaw: 0.0
     pitch: 0.0
 
+economy:
+  # Starting balance for a player's first join.
+  starting-balance: 100.00
+
 messages:
   no-permission: "&cУ тебя нет прав на эту команду."
   player-only: "&cЭту команду может выполнить только игрок."
@@ -20,3 +24,14 @@ messages:
   reloaded: "&aКонфигурация VeltrixCore перезагружена."
   usage: "&7Использование: &f/veltrix [info|reload]"
   info: "&7Ядро сервера: &dVeltrixCore &7| Версия: &f%version%"
+  money-self: "&7Твой баланс: &a%balance% ⛃"
+  money-other: "&7Баланс игрока &f%player%&7: &a%balance% ⛃"
+  player-not-found: "&cИгрок не найден или не в сети."
+  pay-usage: "&7Использование: &f/pay <игрок> <сумма>"
+  invalid-amount: "&cУкажи положительную сумму с точностью до 2 знаков."
+  pay-self: "&cНельзя переводить деньги самому себе."
+  not-enough-money: "&cНедостаточно средств."
+  pay-sent: "&aТы отправил &f%amount% ⛃ &aигроку &f%player%&a."
+  pay-received: "&aТы получил &f%amount% ⛃ &aот игрока &f%player%&a."
+  eco-usage: "&7Использование: &f/eco <give|take|set> <игрок> <сумма>"
+  eco-done: "&aБаланс игрока &f%player% &aобновлён. Новый баланс: &f%balance% ⛃"
