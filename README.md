@@ -43,6 +43,6 @@ The JAR is produced in `build/libs/`. GitHub Actions builds the plugin on pushes
 
 ## Current status
 
-Spawn and economy modules are implemented in source. The build workflow is configured. The latest economy changes are awaiting a fresh CI build.
+Spawn and economy modules are implemented in source. The GitHub Actions build completed the plugin compilation and uploaded the VeltrixCore JAR artifact.
 
 Target baseline: Paper 26.3 / Java 25. Hosting and the full plugin stack still need confirmation and integration testing before launch.
