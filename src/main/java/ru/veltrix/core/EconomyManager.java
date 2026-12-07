@@ -20,8 +20,8 @@ public final class EconomyManager {
     public EconomyManager(VeltrixCore plugin) {
         this.plugin = plugin;
         this.dataFile = new File(plugin.getDataFolder(), "balances.yml");
-        this.startingBalance = plugin.getConfig().getBigDecimal("economy.starting-balance",
-                new BigDecimal("100.00")).setScale(2);
+        this.startingBalance = new BigDecimal(
+                plugin.getConfig().getString("economy.starting-balance", "100.00")).setScale(2);
         load();
     }
 
