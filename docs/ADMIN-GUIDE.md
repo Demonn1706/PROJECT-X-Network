@@ -16,6 +16,12 @@
 | `/veltrix reload` | Operator / veltrix.admin | Reload config |
 | `/setspawn` | Operator / veltrix.admin | Save spawn |
 | `/spawn` | Players with veltrix.spawn | Return to spawn |
+| `/money` | Everyone | View own balance |
+| `/money <player>` | veltrix.economy.view-others | View online player's balance |
+| `/pay <player> <amount>` | Everyone | Transfer money to an online player |
+| `/eco <give|take|set> <player> <amount>` | veltrix.economy.admin | Manage online player's balance |
+
+New players receive the configured starting balance on first join. Balances are stored in the plugin's `balances.yml` file. Back it up together with the world and other plugin data.
 
 ## Recovery
 - Stop the server before restoring a world backup.
