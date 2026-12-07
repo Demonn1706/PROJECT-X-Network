@@ -41,6 +41,8 @@ The JAR is produced in `build/libs/`. GitHub Actions compiles the plugin on push
 - `/ah`, `/ah sell <price>`, `/ah buy <id>`, `/ah cancel <id>` — player auction.
 - `/crate key`, `/crate open` — keys and reward crates.
 - `/rank` — view ranks.
+- `/quest` — mining and zombie-hunting quests; `/quest claim <miner|hunter>` pays in-game currency.
+- `/arena list`, `/arena <name>` — arena warps; staff use `/arena set|remove <name>`.
 - `/pvp [on|off]` — personal PvP preference; player-vs-player damage is cancelled if either participant has PvP disabled.
 - `/claim`, `/unclaim`, `/claiminfo`, `/trust`, `/untrust` — land protection.
 - `/clan create|invite|accept|leave|kick|info|disband` — clans.
@@ -54,7 +56,10 @@ The JAR is produced in `build/libs/`. GitHub Actions compiles the plugin on push
 - `/crate give <player> [amount]` — `veltrix.crate.admin`.
 - `/rank set <player> <default|vip|mvp|legend>` — `veltrix.rank.admin`.
 - `/ah cancel <id>` for any listing — `veltrix.auction.admin`.
-- `/report <player> <reason>` — player reports; `/warn`, `/freeze`, `/unfreeze`, `/staffchat` — moderation tools.\n- `/veltrix reload`, `/setspawn` — `veltrix.admin`.\n- Moderation permissions: `veltrix.moderation.notify`, `.warn`, `.freeze`, and `veltrix.staffchat`; arena setup: `veltrix.arena.admin`.\n
+- `/report <player> <reason>` — player reports; `/warn`, `/freeze`, `/unfreeze`, `/staffchat` — moderation tools.
+- `/veltrix reload`, `/setspawn` — `veltrix.admin`.
+- Moderation permissions: `veltrix.moderation.notify`, `.warn`, `.freeze`, and `veltrix.staffchat`; arena setup: `veltrix.arena.admin`.
+
 
 Ranks are manually assigned by staff; no real-money checkout, payment processor or paid subscription is built into the plugin. Crate keys are granted by staff. Player balances, claims, clans, auction listings, crate keys, ranks and PvP preferences are stored in the plugin data folder.
 
