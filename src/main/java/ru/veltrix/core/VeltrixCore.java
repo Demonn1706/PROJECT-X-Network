@@ -17,7 +17,10 @@ import java.math.RoundingMode;
 
 public final class VeltrixCore extends JavaPlugin implements Listener {
 
-    private EconomyManager economy;\n    private GameplayManager gameplay;\n\n    public EconomyManager getEconomyManager() { return economy; }
+    private EconomyManager economy;
+    private GameplayManager gameplay;
+
+    public EconomyManager getEconomyManager() { return economy; }
 
     private String color(String input) {
         return ChatColor.translateAlternateColorCodes('&', input == null ? "" : input);
@@ -36,6 +39,7 @@ public final class VeltrixCore extends JavaPlugin implements Listener {
     public void onEnable() {
         saveDefaultConfig();
         economy = new EconomyManager(this);
+        gameplay = new GameplayManager(this);
         getServer().getPluginManager().registerEvents(this, this);
         getLogger().info("VeltrixCore enabled. VELTRIX Survival core is ready.");
     }
