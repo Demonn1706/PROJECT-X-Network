@@ -1,4 +1,4 @@
-# PROJECT X — Roadmap
+# VELTRIX — Roadmap
 
 ## Phase 1 — Foundation
 - [x] Initialize repository and project structure.
@@ -17,7 +17,7 @@
 - [ ] Anti-cheat and logging.
 
 ## Phase 3 — Polish
-- [ ] Custom PROJECT X plugin.
+- [ ] Custom VELTRIX plugin.
 - [ ] Resource pack and visual identity.
 - [ ] Performance tests with simulated load.
 - [ ] Backup and restore procedure.
