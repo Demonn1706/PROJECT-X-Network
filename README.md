@@ -1,4 +1,4 @@
-# PROJECT X Network
+# VELTRIX Network
 
 Minecraft Java Survival network inspired by the quality-of-life systems of large survival servers.
 
@@ -12,7 +12,7 @@ Minecraft Java Survival network inspired by the quality-of-life systems of large
 ## Repository layout
 
 - `server/` — server properties and deployment templates.
-- `plugins/ProjectXCore/` — custom PROJECT X plugin source.
+- `plugins/ProjectXCore/` — custom VELTRIX plugin source.
 - `plugins/configs/` — third-party plugin configuration templates.
 - `maps/` — spawn, arenas and build documentation.
 - `resourcepack/` — resource-pack source and assets.
