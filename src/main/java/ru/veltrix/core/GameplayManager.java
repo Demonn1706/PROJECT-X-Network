@@ -35,7 +35,7 @@ public final class GameplayManager implements Listener, CommandExecutor {
         this.plugin = plugin;
         this.file = new File(plugin.getDataFolder(), "gameplay.yml");
         this.data = YamlConfiguration.loadConfiguration(file);
-        String[] commands = {"home","sethome","delhome","tpa","tpaccept","tpdeny","msg","r","kit","daily","menu","back"};
+        String[] commands = {"home","sethome","delhome","tpa","tpaccept","tpdeny","msg","r","kit","daily","menu","back","rules"};
         for (String name : commands) {
             if (plugin.getCommand(name) != null) plugin.getCommand(name).setExecutor(this);
         }
@@ -99,7 +99,7 @@ public final class GameplayManager implements Listener, CommandExecutor {
         String name = cmd.getName().toLowerCase(Locale.ROOT);
         Player p = player(sender); if (p == null) return true;
         switch (name) {
-            case "menu" -> openMenu(p);
+            case "menu" -> openMenu(p);\n            case "rules" -> { send(p, "&dПравила VELTRIX:"); send(p, "&71. Запрещены читы, X-Ray и использование багов."); send(p, "&72. Запрещены оскорбления, спам и токсичное поведение."); send(p, "&73. Не мешай игре других игроков и уважай их постройки."); send(p, "&74. Запрещены дюпы, обман и вред серверу."); send(p, "&7Полный свод правил публикуется администрацией."); }
             case "sethome" -> {
                 String home = a.length == 0 ? "home" : a[0].toLowerCase(Locale.ROOT);
                 if (!home.matches("[a-z0-9_-]{1,16}")) { send(p, "&cИмя дома: 1–16 символов (латиница/цифры)."); return true; }
