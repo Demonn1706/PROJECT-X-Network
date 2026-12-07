@@ -22,7 +22,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public final class GameplayManager implements Listener, CommandExecutor {
+public final class GameplayManager implements Listener, CommandExecutor {\n    private static final int MAX_HOMES = 3;
     private final VeltrixCore plugin;
     private final File file;
     private final YamlConfiguration data;
@@ -105,7 +105,7 @@ public final class GameplayManager implements Listener, CommandExecutor {
                 if (!home.matches("[a-z0-9_-]{1,16}")) { send(p, "&cИмя дома: 1–16 символов (латиница/цифры)."); return true; }
                 String base = "homes." + key(p) + "." + home;
                 if (!data.contains(base) && data.getConfigurationSection("homes." + key(p)) != null &&
-                        data.getConfigurationSection("homes." + key(p)).getKeys(false).size() >= 3) {
+                        data.getConfigurationSection("homes." + key(p)).getKeys(false).size() >= MAX_HOMES) {
                     send(p, "&cМожно создать максимум 3 дома."); return true;
                 }
                 saveLocation(base, p.getLocation()); save(); send(p, "&aДом &f" + home + " &aсохранён.");
@@ -169,7 +169,7 @@ public final class GameplayManager implements Listener, CommandExecutor {
                 if (a.length != 1 || !a[0].equalsIgnoreCase("starter")) { send(p, "&eИспользование: /kit starter"); return true; }
                 String path = "kits.starter." + key(p);
                 if (data.getBoolean(path)) { send(p, "&cСтартовый набор уже получен."); return true; }
-                Map<Integer, ItemStack> items = new HashMap<>();
+                int freeSlots = 0;\n                for (ItemStack content : p.getInventory().getStorageContents()) if (content == null || content.getType().isAir()) freeSlots++;\n                if (freeSlots < 6) { send(p, "&cОсвободи минимум 6 слотов инвентаря."); return true; }\n                Map<Integer, ItemStack> items = new HashMap<>();
                 items.put(0, new ItemStack(Material.STONE_SWORD)); items.put(1, new ItemStack(Material.STONE_PICKAXE));
                 items.put(2, new ItemStack(Material.STONE_AXE)); items.put(3, new ItemStack(Material.STONE_SHOVEL));
                 items.put(4, new ItemStack(Material.BREAD, 16)); items.put(5, new ItemStack(Material.TORCH, 32));
