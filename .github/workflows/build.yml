@@ -2,7 +2,7 @@ name: Build VeltrixCore
 
 on:
   push:
-    branches: [main]
+    branches: ['**']
     paths:
       - 'src/**'
       - 'build.gradle'
