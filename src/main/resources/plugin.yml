@@ -1,0 +1,27 @@
+name: VeltrixCore
+version: '${version}'
+main: ru.veltrix.core.VeltrixCore
+api-version: '26.1'
+author: VELTRIX
+description: Core plugin for the VELTRIX Survival network.
+website: https://github.com/Demonn1706/PROJECT-X-Network
+
+commands:
+  veltrix:
+    description: Main VELTRIX administration and information command.
+    usage: /veltrix [info|reload]
+    aliases: [vx]
+  spawn:
+    description: Teleport to the VELTRIX spawn.
+    usage: /spawn
+  setspawn:
+    description: Set the VELTRIX spawn at your current location.
+    usage: /setspawn
+
+permissions:
+  veltrix.admin:
+    description: Allows access to VELTRIX administrative commands.
+    default: op
+  veltrix.spawn:
+    description: Allows use of the spawn command.
+    default: true
