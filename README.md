@@ -9,7 +9,7 @@ VELTRIX is a Minecraft Java Survival project focused on a polished, fair and com
 - One Paper Survival server.
 - Initial target: 20–30 players.
 - Custom core plugin: `VeltrixCore`.
-- Core systems: spawn management, persistent economy, homes, teleport requests, private messages, starter kit, daily rewards, protected claims, clans, item shop, player auction, reward crates, ranks and PvP opt-out.
+- Core systems: spawn management, persistent economy, homes, teleport requests, private messages, starter kit, daily rewards, protected claims, clans, item shop, player auction, reward crates, ranks, PvP opt-out, quests, arena warps and moderation tools.
 - No paid dependency or subscription is required for these core systems.
 - Lobby/proxy and extra modes only when the community grows enough to justify them.
 
@@ -54,7 +54,7 @@ The JAR is produced in `build/libs/`. GitHub Actions compiles the plugin on push
 - `/crate give <player> [amount]` — `veltrix.crate.admin`.
 - `/rank set <player> <default|vip|mvp|legend>` — `veltrix.rank.admin`.
 - `/ah cancel <id>` for any listing — `veltrix.auction.admin`.
-- `/veltrix reload`, `/setspawn` — `veltrix.admin`.
+- `/report <player> <reason>` — player reports; `/warn`, `/freeze`, `/unfreeze`, `/staffchat` — moderation tools.\n- `/veltrix reload`, `/setspawn` — `veltrix.admin`.\n- Moderation permissions: `veltrix.moderation.notify`, `.warn`, `.freeze`, and `veltrix.staffchat`; arena setup: `veltrix.arena.admin`.\n
 
 Ranks are manually assigned by staff; no real-money checkout, payment processor or paid subscription is built into the plugin. Crate keys are granted by staff. Player balances, claims, clans, auction listings, crate keys, ranks and PvP preferences are stored in the plugin data folder.
 
