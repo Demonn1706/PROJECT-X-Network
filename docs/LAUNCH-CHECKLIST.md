@@ -11,15 +11,15 @@
 - [ ] Set online-mode=true and enforce-secure-profile=true.
 - [ ] Keep whitelist enabled during setup.
 - [ ] Configure server.properties from the example template.
-- [ ] Install only reviewed plugins with pinned versions.
-- [ ] Configure permission groups and staff roles.
+- [ ] Install only reviewed plugins with pinned versions.\n- [ ] Install GrimAC for anti-cheat and LuckPerms for permission groups; test on staging first.\n- [ ] Configure the backup plugin or host backups and verify an off-host copy.
+- [ ] Configure permission groups and staff roles using `docs/LUCKPERMS-SETUP.md`.\n- [ ] Set arena locations with `/arena set <name>` after building them.
 - [ ] Set spawn using /setspawn.
 - [ ] Configure backups and test a restore.
 - [ ] Test restart, crash recovery and update procedure.
 
 ## Closed beta
 - [ ] Test with staff accounts.
-- [ ] Test claims, economy, clans, PvP and trading together.
+- [ ] Test claims, economy, clans, PvP, auction, quests, arenas and moderation together.
 - [ ] Test performance with a representative player load.
 - [ ] Publish rules, privacy notice and support/appeal process.
 - [ ] Resolve critical and high-severity issues.
