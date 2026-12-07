@@ -1,6 +1,6 @@
 # Plugin policy
 
-Third-party plugin configuration templates belong in `configs/`. Custom PROJECT X code belongs in `ProjectXCore/`.
+Third-party plugin configuration templates belong in `configs/`. Custom VELTRIX code belongs in `VeltrixCore/`.
 
 For every dependency, record:
 - official project/source URL;
