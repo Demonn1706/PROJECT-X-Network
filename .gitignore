@@ -1,0 +1,27 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Java / Gradle
+.gradle/
+build/
+out/
+*.class
+
+# Server runtime data (never commit live player data)
+logs/
+crash-reports/
+world/
+world_nether/
+world_the_end/
+plugins/*/data/
+cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
