@@ -113,11 +113,11 @@ public final class ClaimManager implements Listener, CommandExecutor {
         return true;
     }
 
-    @EventHandler public void onBreak(BlockBreakEvent e) { if (protect(e.getPlayer(), e.getBlock().getLocation())) e.setCancelled(true); }
+    @EventHandler public void onBreak(BlockBreakEvent e) { if (protect(e.getPlayer(), e.getBlockClicked().getLocation())) e.setCancelled(true); }
     @EventHandler public void onPlace(BlockPlaceEvent e) { if (protect(e.getPlayer(), e.getBlock().getLocation())) e.setCancelled(true); }
     @EventHandler public void onInteract(PlayerInteractEvent e) {
         if (e.getClickedBlock() != null && protect(e.getPlayer(), e.getClickedBlock().getLocation())) e.setCancelled(true);
     }
-    @EventHandler public void onBucketEmpty(PlayerBucketEmptyEvent e) { if (protect(e.getPlayer(), e.getBlock().getRelative(e.getBlockFace()).getLocation())) e.setCancelled(true); }
+    @EventHandler public void onBucketEmpty(PlayerBucketEmptyEvent e) { if (protect(e.getPlayer(), e.getBlockClicked().getRelative(e.getBlockFace()).getLocation())) e.setCancelled(true); }
     @EventHandler public void onBucketFill(PlayerBucketFillEvent e) { if (protect(e.getPlayer(), e.getBlock().getLocation())) e.setCancelled(true); }
 }
