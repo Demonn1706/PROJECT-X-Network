@@ -17,6 +17,16 @@ commands:
   setspawn:
     description: Set the VELTRIX spawn at your current location.
     usage: /setspawn
+  money:
+    description: View your balance or another player's balance.
+    usage: /money [player]
+    aliases: [bal, balance]
+  pay:
+    description: Send money to another online player.
+    usage: /pay <player> <amount>
+  eco:
+    description: Manage player balances.
+    usage: /eco <give|take|set> <player> <amount>
 
 permissions:
   veltrix.admin:
@@ -25,3 +35,9 @@ permissions:
   veltrix.spawn:
     description: Allows use of the spawn command.
     default: true
+  veltrix.economy.admin:
+    description: Allows staff to manage player balances.
+    default: op
+  veltrix.economy.view-others:
+    description: Allows staff to view another player's balance.
+    default: op
