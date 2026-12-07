@@ -2,7 +2,7 @@ name: Build VeltrixCore
 
 on:
   push:
-    branches: [main]
+    branches: ['**']
     paths:
       - 'src/**'
       - 'build.gradle'
@@ -15,7 +15,6 @@ on:
 permissions:
   contents: read
 
-# Unique run group prevents a stale queued run from blocking new builds.
 concurrency:
   group: veltrixcore-build-${{ github.run_id }}
   cancel-in-progress: false
@@ -23,7 +22,7 @@ concurrency:
 jobs:
   build:
     name: Compile Paper plugin
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - name: Checkout source
