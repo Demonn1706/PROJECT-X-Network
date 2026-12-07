@@ -75,6 +75,7 @@ public final class GameplayManager implements Listener, CommandExecutor {
         put(inv, 14, Material.CHEST, "&dНабор", "&7Стартовый набор: /kit starter");
         put(inv, 15, Material.GOLD_INGOT, "&6Ежедневная награда", "&7Получить: /daily");
         put(inv, 16, Material.BOOK, "&fПравила", "&7Основные правила сервера");
+        put(inv, 17, Material.EMERALD_BLOCK, "&aМагазин", "&7Открыть /shop");
         p.openInventory(inv);
     }
     private void put(Inventory inv, int slot, Material material, String name, String lore) {
@@ -92,6 +93,7 @@ public final class GameplayManager implements Listener, CommandExecutor {
             case 14 -> { p.closeInventory(); p.performCommand("kit starter"); }
             case 15 -> { p.closeInventory(); p.performCommand("daily"); }
             case 16 -> { p.closeInventory(); p.performCommand("rules"); }
+            case 17 -> { p.closeInventory(); p.performCommand("shop"); }
             default -> {}
         }
     }
