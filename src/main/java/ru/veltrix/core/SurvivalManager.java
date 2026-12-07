@@ -95,7 +95,7 @@ public final class SurvivalManager implements Listener, CommandExecutor {
 
     private boolean quest(CommandSender sender, String[] args) {
         if (!(sender instanceof Player player)) { msg(sender, "&cКоманда доступна только игроку."); return true; }
-        msg(player, "&dЕжедневные задания VELTRIX:");
+        msg(player, "&dЗадания VELTRIX:");
         questLine(player, "miner", "Шахтёр", "Добудь 64 блока камня", 64, 250);
         questLine(player, "hunter", "Охотник", "Убей 10 зомби", 10, 350);
         if (args.length == 0 || args[0].equalsIgnoreCase("list") || args[0].equalsIgnoreCase("progress")) {
