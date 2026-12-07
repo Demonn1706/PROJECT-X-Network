@@ -9,8 +9,8 @@ VELTRIX is a Minecraft Java Survival project focused on a polished, fair and com
 - One Paper Survival server.
 - Initial target: 20–30 players.
 - Custom core plugin: `VeltrixCore`.
-- Implemented core: spawn management and persistent player economy.
-- Planned systems: clans, land claims, PvP, auction house, quests, crates and ranks.
+- Implemented core: spawn management, persistent economy, homes, player teleports, private messages, starter kit, daily rewards, claims, clans and item shop.
+- Planned systems: PvP modes, auction house, quests, crates and ranks.
 - Lobby/proxy and extra modes only when the community grows enough to justify them.
 
 ## Repository layout
@@ -49,6 +49,6 @@ The JAR is produced in `build/libs/`. GitHub Actions builds the plugin on pushes
 
 ## Current status
 
-Spawn, persistent economy, player homes, teleport requests, private messages, starter kit, daily rewards, menu, basic chunk claims, clans and an interactive item shop are implemented in source. The expanded build still requires a successful CI run and in-game integration testing before replacing the currently installed JAR.
+Spawn, persistent economy, player homes, teleport requests, private messages, starter kit, daily rewards, menu, basic chunk claims, clans and an interactive item shop are implemented in source. The latest source fix addresses the claim block-break event accessor; the expanded JAR still requires a successful CI build and in-game integration testing before replacing the currently installed JAR.
 
 Target baseline: Paper 26.3 / Java 25. Hosting and the full plugin stack still need confirmation and integration testing before launch.
