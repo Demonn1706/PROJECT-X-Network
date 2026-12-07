@@ -28,20 +28,6 @@ commands:
     description: Manage player balances.
     usage: /eco <give|take|set> <player> <amount>
 
-permissions:
-  veltrix.admin:
-    description: Allows access to VELTRIX administrative commands.
-    default: op
-  veltrix.spawn:
-    description: Allows use of the spawn command.
-    default: true
-  veltrix.economy.admin:
-    description: Allows staff to manage player balances.
-    default: op
-  veltrix.economy.view-others:
-    description: Allows staff to view another player's balance.
-    default: op
-
   home:
     description: Teleport to your saved home.
     usage: /home [name]
@@ -82,3 +68,19 @@ permissions:
   rules:
     description: Show server rules.
     usage: /rules
+
+
+permissions:
+  veltrix.admin:
+    description: Allows access to VELTRIX administrative commands.
+    default: op
+  veltrix.spawn:
+    description: Allows use of the spawn command.
+    default: true
+  veltrix.economy.admin:
+    description: Allows staff to manage player balances.
+    default: op
+  veltrix.economy.view-others:
+    description: Allows staff to view another player's balance.
+    default: op
+
