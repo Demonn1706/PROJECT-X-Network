@@ -61,10 +61,10 @@ The JAR is produced in `build/libs/`. GitHub Actions compiles the plugin on push
 - Moderation permissions: `veltrix.moderation.notify`, `.warn`, `.freeze`, and `veltrix.staffchat`; arena setup: `veltrix.arena.admin`.
 
 
-Ranks are manually assigned by staff; no real-money checkout, payment processor or paid subscription is built into the plugin. Crate keys are granted by staff. Player balances, claims, clans, auction listings, crate keys, ranks and PvP preferences are stored in the plugin data folder.
+Ranks are manually assigned by staff; no real-money checkout, payment processor or paid subscription is built into the plugin. Crate keys are granted by staff. Player balances, claims, clans, auction listings, crate keys, ranks, PvP preferences, quest progress, arena points and moderation logs are stored in the plugin data folder.
 
 ## Release status
 
-The source is built with Java 25 against Paper API 26.3. CI confirms compilation; a live integration test on the hosted server is still required before public launch. The spawn's physical architecture, resource pack, anti-cheat/moderation stack, backup/restore and 20–30-player performance test remain launch tasks.
+The source is built with Java 25 against Paper API 26.3. CI confirms compilation; a live integration test on the hosted server is still required before public launch. The physical spawn and arena builds, resource pack, dedicated anti-cheat installation/tuning, LuckPerms setup, backup/restore test and 20–30-player performance test remain launch tasks.
 
 Target baseline: Paper 26.3 / Java 25.
