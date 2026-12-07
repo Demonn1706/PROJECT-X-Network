@@ -7,7 +7,8 @@
 - [x] Add automated Java build workflow.
 - [x] Select a stable technical baseline: Paper 26.3 / Java 25.
 - [x] Confirm hosting plan and Java 25 availability.
-- [x] Run the first successful Java 25 CI build.\n- [ ] Pin one exact Paper API build after a successful staging test.
+- [x] Run the first successful Java 25 CI build.
+- [ ] Pin one exact Paper API build after a successful staging test.
 
 ## Phase 2 — Survival launch
 - [x] Spawn commands and persistent spawn location in VeltrixCore.
