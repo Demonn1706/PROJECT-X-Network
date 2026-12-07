@@ -101,6 +101,27 @@ commands:
   pvp:
     description: Toggle your player-versus-player protection preference.
     usage: /pvp [on|off]
+  quest:
+    description: View and claim survival quests.
+    usage: /quest [list|progress|claim]
+  arena:
+    description: List, set, remove or teleport to arenas.
+    usage: /arena [list|set|remove|name]
+  report:
+    description: Report an online player to staff.
+    usage: /report <player> <reason>
+  warn:
+    description: Issue and log a moderation warning.
+    usage: /warn <player> <reason>
+  freeze:
+    description: Temporarily freeze an online player.
+    usage: /freeze <player>
+  unfreeze:
+    description: Release a frozen player.
+    usage: /unfreeze <player>
+  staffchat:
+    description: Send a message to staff chat.
+    usage: /staffchat <message>
 
 permissions:
   veltrix.admin:
@@ -126,4 +147,19 @@ permissions:
     default: op
   veltrix.rank.admin:
     description: Allows staff to assign player ranks.
+    default: op
+  veltrix.arena.admin:
+    description: Allows staff to create and remove arena teleport points.
+    default: op
+  veltrix.moderation.notify:
+    description: Receives player reports.
+    default: op
+  veltrix.moderation.warn:
+    description: Allows staff to issue player warnings.
+    default: op
+  veltrix.moderation.freeze:
+    description: Allows staff to freeze and unfreeze players.
+    default: op
+  veltrix.staffchat:
+    description: Allows access to private staff chat.
     default: op
