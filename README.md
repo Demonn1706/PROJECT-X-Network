@@ -39,10 +39,10 @@ The JAR is produced in `build/libs/`. GitHub Actions builds the plugin on pushes
 - `/setspawn` and `/spawn`
 - `/money` and `/money <player>`
 - `/pay <player> <amount>`
-- `/eco <give|take|set> <player> <amount>`
+- `/eco <give|take|set> <player> <amount>`\n- `/menu`, `/rules`, `/shop`\n- `/sethome [name]`, `/home [name]`, `/delhome <name>`, `/back`\n- `/tpa <player>`, `/tpaccept`, `/tpdeny`, `/msg`, `/r`\n- `/kit starter`, `/daily`\n- `/claim`, `/unclaim`, `/claiminfo`, `/trust`, `/untrust`\n- `/clan create|invite|accept|leave|kick|info|disband`
 
 ## Current status
 
-Spawn and economy modules are implemented in source. The GitHub Actions build completed the plugin compilation and uploaded the VeltrixCore JAR artifact.
+Spawn, persistent economy, player homes, teleport requests, private messages, starter kit, daily rewards, menu, basic chunk claims, clans and an interactive item shop are implemented in source. The expanded build still requires a successful CI run and in-game integration testing before replacing the currently installed JAR.
 
 Target baseline: Paper 26.3 / Java 25. Hosting and the full plugin stack still need confirmation and integration testing before launch.
