@@ -9,15 +9,14 @@ VELTRIX is a Minecraft Java Survival project focused on a polished, fair and com
 - One Paper Survival server.
 - Initial target: 20–30 players.
 - Custom core plugin: `VeltrixCore`.
-- Implemented core: spawn management, persistent economy, homes, player teleports, private messages, starter kit, daily rewards, claims, clans and item shop.
-- Planned systems: PvP modes, auction house, quests, crates and ranks.
+- Core systems: spawn management, persistent economy, homes, teleport requests, private messages, starter kit, daily rewards, protected claims, clans, item shop, player auction, reward crates, ranks and PvP opt-out.
+- No paid dependency or subscription is required for these core systems.
 - Lobby/proxy and extra modes only when the community grows enough to justify them.
 
 ## Repository layout
 
 - `src/` — VeltrixCore Java source.
 - `server/` — server properties and deployment templates.
-- `plugins/configs/` — third-party plugin configuration templates.
 - `docs/` — setup, operations, technical baseline and launch plan.
 - `maps/` — spawn, arenas and build documentation.
 - `resourcepack/` — resource-pack source and assets.
@@ -31,24 +30,36 @@ Requirements: JDK 25 and Gradle 9.2.1 or compatible.
 gradle clean build
 ```
 
-The JAR is produced in `build/libs/`. GitHub Actions builds the plugin on pushes and pull requests.
+The JAR is produced in `build/libs/`. GitHub Actions compiles the plugin on pushes and pull requests and publishes the JAR as a workflow artifact.
 
-## Current commands
+## Player commands
 
-- `/veltrix` and `/veltrix reload`
-- `/setspawn` and `/spawn`
-- `/money` and `/money <player>`
-- `/pay <player> <amount>`
-- `/eco <give|take|set> <player> <amount>`
-- `/menu`, `/rules`, `/shop`
-- `/sethome [name]`, `/home [name]`, `/delhome <name>`, `/back`
-- `/tpa <player>`, `/tpaccept`, `/tpdeny`, `/msg`, `/r`
-- `/kit starter`, `/daily`
-- `/claim`, `/unclaim`, `/claiminfo`, `/trust`, `/untrust`
-- `/clan create|invite|accept|leave|kick|info|disband`
+- `/veltrix` — core information.
+- `/spawn`, `/setspawn` — spawn.
+- `/money`, `/pay <player> <amount>` — economy.
+- `/shop` — item shop.
+- `/ah`, `/ah sell <price>`, `/ah buy <id>`, `/ah cancel <id>` — player auction.
+- `/crate key`, `/crate open` — keys and reward crates.
+- `/rank` — view ranks.
+- `/pvp [on|off]` — personal PvP preference; player-vs-player damage is cancelled if either participant has PvP disabled.
+- `/claim`, `/unclaim`, `/claiminfo`, `/trust`, `/untrust` — land protection.
+- `/clan create|invite|accept|leave|kick|info|disband` — clans.
+- `/sethome [name]`, `/home [name]`, `/delhome <name>`, `/back` — homes.
+- `/tpa <player>`, `/tpaccept`, `/tpdeny`, `/msg`, `/r` — player communication.
+- `/kit starter`, `/daily`, `/menu`, `/rules` — starter experience.
 
-## Current status
+## Staff commands and permissions
 
-Spawn, persistent economy, player homes, teleport requests, private messages, starter kit, daily rewards, menu, basic chunk claims, clans and an interactive item shop are implemented in source. The claim block-break event accessor is fixed. The expanded plugin has now compiled successfully with Java 25 and Paper API 26.3 on GitHub Actions (source commit `48f82d398d2043aff7bd576527415810c06337b0`). The generated JAR still needs in-game integration testing on the hosted server before public launch.
+- `/eco <give|take|set> <player> <amount>` — `veltrix.economy.admin`.
+- `/crate give <player> [amount]` — `veltrix.crate.admin`.
+- `/rank set <player> <default|vip|mvp|legend>` — `veltrix.rank.admin`.
+- `/ah cancel <id>` for any listing — `veltrix.auction.admin`.
+- `/veltrix reload`, `/setspawn` — `veltrix.admin`.
 
-Target baseline: Paper 26.3 / Java 25. Hosting and the full plugin stack still need confirmation and integration testing before launch.
+Ranks are manually assigned by staff; no real-money checkout, payment processor or paid subscription is built into the plugin. Crate keys are granted by staff. Player balances, claims, clans, auction listings, crate keys, ranks and PvP preferences are stored in the plugin data folder.
+
+## Release status
+
+The source is built with Java 25 against Paper API 26.3. CI confirms compilation; a live integration test on the hosted server is still required before public launch. The spawn's physical architecture, resource pack, anti-cheat/moderation stack, backup/restore and 20–30-player performance test remain launch tasks.
+
+Target baseline: Paper 26.3 / Java 25.

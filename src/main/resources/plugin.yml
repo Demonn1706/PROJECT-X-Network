@@ -27,7 +27,6 @@ commands:
   eco:
     description: Manage player balances.
     usage: /eco <give|take|set> <player> <amount>
-
   home:
     description: Teleport to your saved home.
     usage: /home [name]
@@ -68,8 +67,6 @@ commands:
   rules:
     description: Show server rules.
     usage: /rules
-
-
   shop:
     description: Open the VELTRIX item shop.
     usage: /shop
@@ -91,6 +88,19 @@ commands:
   untrust:
     description: Revoke a player's access to your current claim.
     usage: /untrust <player>
+  ah:
+    description: Open the player auction listing or manage your lots.
+    usage: /ah [sell|buy|cancel]
+    aliases: [auction]
+  crate:
+    description: Manage and open reward crates.
+    usage: /crate [key|open|give]
+  rank:
+    description: View ranks or assign a rank as an administrator.
+    usage: /rank [list|set]
+  pvp:
+    description: Toggle your player-versus-player protection preference.
+    usage: /pvp [on|off]
 
 permissions:
   veltrix.admin:
@@ -108,4 +118,12 @@ permissions:
   veltrix.claims.admin:
     description: Allows staff to remove any player claim.
     default: op
-
+  veltrix.auction.admin:
+    description: Allows staff to cancel any auction lot.
+    default: op
+  veltrix.crate.admin:
+    description: Allows staff to grant crate keys.
+    default: op
+  veltrix.rank.admin:
+    description: Allows staff to assign player ranks.
+    default: op
