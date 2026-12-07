@@ -15,14 +15,15 @@ on:
 permissions:
   contents: read
 
+# Unique run group prevents a stale queued run from blocking new builds.
 concurrency:
-  group: veltrixcore-build-${{ github.ref }}
-  cancel-in-progress: true
+  group: veltrixcore-build-${{ github.run_id }}
+  cancel-in-progress: false
 
 jobs:
   build:
     name: Compile Paper plugin
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Checkout source
