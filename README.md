@@ -39,7 +39,13 @@ The JAR is produced in `build/libs/`. GitHub Actions builds the plugin on pushes
 - `/setspawn` and `/spawn`
 - `/money` and `/money <player>`
 - `/pay <player> <amount>`
-- `/eco <give|take|set> <player> <amount>`\n- `/menu`, `/rules`, `/shop`\n- `/sethome [name]`, `/home [name]`, `/delhome <name>`, `/back`\n- `/tpa <player>`, `/tpaccept`, `/tpdeny`, `/msg`, `/r`\n- `/kit starter`, `/daily`\n- `/claim`, `/unclaim`, `/claiminfo`, `/trust`, `/untrust`\n- `/clan create|invite|accept|leave|kick|info|disband`
+- `/eco <give|take|set> <player> <amount>`
+- `/menu`, `/rules`, `/shop`
+- `/sethome [name]`, `/home [name]`, `/delhome <name>`, `/back`
+- `/tpa <player>`, `/tpaccept`, `/tpdeny`, `/msg`, `/r`
+- `/kit starter`, `/daily`
+- `/claim`, `/unclaim`, `/claiminfo`, `/trust`, `/untrust`
+- `/clan create|invite|accept|leave|kick|info|disband`
 
 ## Current status
 
