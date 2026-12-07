@@ -11,8 +11,6 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '*/5 * * * *' # temporary one-off verification; removed after the run starts
 
 permissions:
   contents: read
