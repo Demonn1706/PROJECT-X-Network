@@ -23,6 +23,7 @@ public final class VeltrixCore extends JavaPlugin implements Listener {
     private ClanManager clans;
     private ShopManager shop;
     private ExtrasManager extras;
+    private SurvivalManager survival;
 
     public EconomyManager getEconomyManager() { return economy; }
 
@@ -45,11 +46,15 @@ public final class VeltrixCore extends JavaPlugin implements Listener {
         clans = new ClanManager(this);
         shop = new ShopManager(this);
         extras = new ExtrasManager(this);
+        survival = new SurvivalManager(this);
         getServer().getPluginManager().registerEvents(this, this);
         getLogger().info("VeltrixCore enabled. VELTRIX Survival core is ready.");
     }
 
-    @Override public void onDisable() { getLogger().info("VeltrixCore disabled."); }
+    @Override public void onDisable() {
+        if (survival != null) survival.flush();
+        getLogger().info("VeltrixCore disabled.");
+    }
 
     @EventHandler public void onPlayerJoin(PlayerJoinEvent event) { economy.ensureAccount(event.getPlayer()); }
 
