@@ -49,6 +49,6 @@ The JAR is produced in `build/libs/`. GitHub Actions builds the plugin on pushes
 
 ## Current status
 
-Spawn, persistent economy, player homes, teleport requests, private messages, starter kit, daily rewards, menu, basic chunk claims, clans and an interactive item shop are implemented in source. The latest source fix addresses the claim block-break event accessor; the expanded JAR still requires a successful CI build and in-game integration testing before replacing the currently installed JAR.
+Spawn, persistent economy, player homes, teleport requests, private messages, starter kit, daily rewards, menu, basic chunk claims, clans and an interactive item shop are implemented in source. The claim block-break event accessor is fixed. The expanded plugin has now compiled successfully with Java 25 and Paper API 26.3 on GitHub Actions (source commit `48f82d398d2043aff7bd576527415810c06337b0`). The generated JAR still needs in-game integration testing on the hosted server before public launch.
 
 Target baseline: Paper 26.3 / Java 25. Hosting and the full plugin stack still need confirmation and integration testing before launch.
