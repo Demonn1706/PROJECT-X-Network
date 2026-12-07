@@ -113,6 +113,7 @@ public final class ClaimManager implements Listener, CommandExecutor {
         return true;
     }
 
+    // Use BlockBreakEvent#getBlock() (not getBlockClicked()).
     @EventHandler public void onBreak(BlockBreakEvent e) { if (protect(e.getPlayer(), e.getBlock().getLocation())) e.setCancelled(true); }
     @EventHandler public void onPlace(BlockPlaceEvent e) { if (protect(e.getPlayer(), e.getBlock().getLocation())) e.setCancelled(true); }
     @EventHandler public void onInteract(PlayerInteractEvent e) {
