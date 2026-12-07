@@ -41,3 +41,44 @@ permissions:
   veltrix.economy.view-others:
     description: Allows staff to view another player's balance.
     default: op
+
+  home:
+    description: Teleport to your saved home.
+    usage: /home [name]
+  sethome:
+    description: Save your current location as a home.
+    usage: /sethome [name]
+  delhome:
+    description: Delete a saved home.
+    usage: /delhome <name>
+  tpa:
+    description: Request teleportation to a player.
+    usage: /tpa <player>
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /tpaccept
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /tpdeny
+  msg:
+    description: Send a private message.
+    usage: /msg <player> <message>
+    aliases: [tell, whisper]
+  r:
+    description: Reply to a private message.
+    usage: /r <message>
+  kit:
+    description: Claim a kit.
+    usage: /kit starter
+  daily:
+    description: Claim your daily reward.
+    usage: /daily
+  menu:
+    description: Open the VELTRIX player menu.
+    usage: /menu
+  back:
+    description: Return to your previous location.
+    usage: /back
+  rules:
+    description: Show server rules.
+    usage: /rules
