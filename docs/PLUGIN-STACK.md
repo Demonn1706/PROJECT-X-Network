@@ -1,27 +1,32 @@
-# VELTRIX plugin stack — selection plan
+# VELTRIX plugin stack
 
-The first server should stay lean. Do not install several plugins that solve the same problem.
+The first server targets Paper 26.3 / Java 25 with 4 GB RAM and 20–30 player capacity. Keep the stack small; do not install overlapping plugins.
 
-## Required categories
-
-| Category | Purpose | Selection status |
+| Category | Selection | Status |
 |---|---|---|
-| Permissions | Groups and least-privilege access | To select and test |
-| Economy | Currency and balances | To select and test |
-| Claims | Protect player builds | To select and test |
-| Clans | Player communities | To select and test |
-| Auction | Player-to-player trading | To select and test |
-| Anti-cheat | Detect unfair play | To select and test |
-| Backups | Recover worlds and data | Host + plugin strategy to decide |
-| Moderation | Reports, punishments and audit logs | To select and test |
+| Core systems | VeltrixCore (this repository) | Built in CI; requires live-server test |
+| Permissions | LuckPerms (free, open source) | Selected; install/configure on host |
+| Anti-cheat | GrimAC (free, open source) | Selected; install and tune on host |
+| Backups | QuickSave (free) or host-provided backups | Select one; configure off-host copy and test restore |
+| Economy, claims, clans, auction, quests, moderation | VeltrixCore | Implemented; requires staging/live test |
+
+## Official project pages
+
+- LuckPerms: https://modrinth.com/plugin/luckperms
+- GrimAC: https://modrinth.com/plugin/grimac
+- QuickSave: https://modrinth.com/plugin/quick-save
+
+The projects list Paper 26.3 compatibility. Always download the Paper/Bukkit artifact from the official project page, not an unofficial mirror. Pin the exact JAR version after the first successful server test.
+
+## Setup
+
+Follow [LUCKPERMS-SETUP.md](LUCKPERMS-SETUP.md) for staff groups, permissions, anti-cheat and backup guidance.
 
 ## Rules for choosing
 
-1. Confirm the plugin supports Paper 26.3 and Java 25.
-2. Prefer actively maintained projects with public documentation.
-3. Check license and redistribution terms.
-4. Check dependencies and database requirements.
-5. Test interactions between economy, claims, clans and auction plugins.
-6. Pin exact versions after a successful staging test.
-
-Do not copy random plugin JAR files into the repository. Store configuration templates and a dependency/version manifest instead.
+1. Confirm Paper 26.3 and Java 25 compatibility for the exact downloaded build.
+2. Prefer actively maintained projects with public documentation and a clear license.
+3. Check dependencies and configuration before installing.
+4. Test interactions between permissions, claims, clans, auction, anti-cheat and moderation.
+5. Keep a copy of every installed JAR and config version in the server backup.
+6. Do not enable automatic punishments until false positives have been reviewed.
