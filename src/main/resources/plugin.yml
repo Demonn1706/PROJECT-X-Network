@@ -70,6 +70,9 @@ commands:
     usage: /rules
 
 
+  clan:
+    description: Create and manage player clans.
+    usage: /clan [create|invite|accept|leave|kick|info|disband]
   claim:
     description: Claim the current chunk for protection.
     usage: /claim
