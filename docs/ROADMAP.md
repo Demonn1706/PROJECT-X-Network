@@ -10,8 +10,10 @@
 - [ ] Pin a tested Paper API build and run the first successful CI build.
 
 ## Phase 2 — Survival launch
-- [ ] Spawn build and starter experience.
-- [ ] Economy and player shops.
+- [x] Spawn commands and persistent spawn location in VeltrixCore.
+- [ ] Build the in-game spawn and starter experience.
+- [x] Basic persistent economy, balance lookup and player-to-player payments.
+- [ ] Player shops and economy balancing.
 - [ ] Land claims and clan system.
 - [ ] PvP rules and combat logging protection.
 - [ ] Auction house and player trading.
