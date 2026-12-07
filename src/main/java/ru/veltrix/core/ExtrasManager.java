@@ -8,6 +8,7 @@ import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
+import org.bukkit.entity.Projectile;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.entity.EntityDamageByEntityEvent;
@@ -236,9 +237,17 @@ public final class ExtrasManager implements CommandExecutor, Listener {
         player.setPlayerListName(c(RANKS.getOrDefault(rank, "&7Игрок")) + " &8| &f" + player.getName());
     }
 
+    private Player resolvePlayerAttacker(org.bukkit.entity.Entity damager) {
+        if (damager instanceof Player player) return player;
+        if (damager instanceof Projectile projectile && projectile.getShooter() instanceof Player player) return player;
+        return null;
+    }
+
     @EventHandler public void onPlayerDamage(EntityDamageByEntityEvent event) {
-        Player attacker = event.getDamager() instanceof Player p ? p : null;
-        Player victim = event.getEntity() instanceof Player p ? p : null;
-        if (attacker != null && victim != null && (!pvpEnabled(attacker) || !pvpEnabled(victim))) event.setCancelled(true);
+        Player attacker = resolvePlayerAttacker(event.getDamager());
+        Player victim = event.getEntity() instanceof Player player ? player : null;
+        if (attacker != null && victim != null && (!pvpEnabled(attacker) || !pvpEnabled(victim))) {
+            event.setCancelled(true);
+        }
     }
 }
