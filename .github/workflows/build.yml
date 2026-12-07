@@ -7,7 +7,6 @@ on:
       - 'src/**'
       - 'build.gradle'
       - 'settings.gradle'
-      - 'src/main/resources/plugin.yml'
       - '.github/workflows/build.yml'
   pull_request:
     branches: [main]
@@ -16,11 +15,17 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: veltrixcore-build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
-    runs-on: ubuntu-latest
+    name: Compile Paper plugin
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
-      - name: Checkout
+      - name: Checkout source
         uses: actions/checkout@v4
 
       - name: Set up Java 25
@@ -28,17 +33,20 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+          cache: gradle
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.2.1'
 
-      - name: Build plugin
-        run: gradle clean build
+      - name: Compile and test
+        run: gradle --no-daemon clean build
 
       - name: Upload plugin JAR
         uses: actions/upload-artifact@v4
         with:
           name: VeltrixCore
           path: build/libs/*.jar
+          if-no-files-found: error
+          retention-days: 14
