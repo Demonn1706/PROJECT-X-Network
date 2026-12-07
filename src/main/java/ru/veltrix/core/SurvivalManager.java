@@ -46,6 +46,13 @@ public final class SurvivalManager implements Listener, CommandExecutor {
             if (plugin.getCommand(name) != null) plugin.getCommand(name).setExecutor(this);
         }
         plugin.getServer().getPluginManager().registerEvents(this, plugin);
+        plugin.getServer().getScheduler().runTaskTimer(plugin, () -> save(quests, questFile), 1200L, 1200L);
+    }
+
+    public void flush() {
+        save(quests, questFile);
+        save(arenas, arenaFile);
+        save(moderation, moderationFile);
     }
 
     private String c(String value) { return ChatColor.translateAlternateColorCodes('&', value); }
@@ -130,18 +137,16 @@ public final class SurvivalManager implements Listener, CommandExecutor {
         String path = "players." + id(player.getUniqueId()) + ".miner.progress";
         if (!quests.getBoolean("players." + id(player.getUniqueId()) + ".miner.claimed")) {
             quests.set(path, Math.min(64, quests.getInt(path) + 1));
-            save(quests, questFile);
         }
     }
 
     @EventHandler
     public void onMobKill(EntityDeathEvent event) {
         Player killer = event.getEntity().getKiller();
-        if (killer == null || event.getEntityType() != EntityType.ZOMBIE) return;
+        if (killer == null || event.getEntity().getType() != EntityType.ZOMBIE) return;
         String base = "players." + id(killer.getUniqueId()) + ".hunter";
         if (!quests.getBoolean(base + ".claimed")) {
             quests.set(base + ".progress", Math.min(10, quests.getInt(base + ".progress") + 1));
-            save(quests, questFile);
         }
     }
 
