@@ -1,31 +1,40 @@
 # VELTRIX Network
 
-Minecraft Java Survival network inspired by the quality-of-life systems of large survival servers.
+**Your world. Your legacy.**
+
+VELTRIX is a Minecraft Java Survival project focused on a polished, fair and community-driven experience.
 
 ## First release
 
-- One Paper/Purpur Survival server.
+- One Paper Survival server.
 - Initial target: 20–30 players.
-- Planned systems: economy, clans, land claims, PvP, auction house, quests, crates, ranks, anti-cheat, spawn and resource pack.
-- Add a lobby/proxy and extra modes only when the player base requires them.
+- Custom core plugin: `VeltrixCore`.
+- Planned gameplay systems: economy, clans, land claims, PvP, auction house, quests, crates and ranks.
+- Lobby/proxy and extra modes only when the community grows enough to justify them.
 
 ## Repository layout
 
+- `src/` — VeltrixCore Java source.
 - `server/` — server properties and deployment templates.
-- `plugins/ProjectXCore/` — custom VELTRIX plugin source.
 - `plugins/configs/` — third-party plugin configuration templates.
+- `plugins/ProjectXCore/` — legacy documentation path; active plugin source is in the root Gradle project.
 - `maps/` — spawn, arenas and build documentation.
 - `resourcepack/` — resource-pack source and assets.
-- `docs/` — setup, operations and player documentation.
-- `.github/workflows/` — build and validation workflows.
+- `docs/` — setup, operations, technical baseline and launch plan.
+- `.github/workflows/` — automated build.
 
-## Development principles
+## Build VeltrixCore
 
-1. Keep the first deployment simple and maintainable.
-2. Prefer documented, actively maintained plugins.
-3. Never commit passwords, API keys, bot tokens or other secrets.
-4. Test every configuration change before production deployment.
+Requirements: JDK 25 and Gradle 9.2.1 or compatible.
 
-## Status
+```bash
+gradle clean build
+```
 
-Repository initialized. Hosting provider, exact Minecraft version and plugin stack must be confirmed before deployment.
+The JAR is produced in `build/libs/`. GitHub Actions also builds the plugin on pushes and pull requests.
+
+## Current status
+
+The repository and first plugin skeleton are in place. The core currently provides `/veltrix`, `/veltrix reload`, `/setspawn` and `/spawn`. Economy, clans, claims, auction and quests are planned, not yet implemented.
+
+Target baseline: Paper 26.3 / Java 25. Hosting and the full plugin stack still need confirmation and integration testing before launch.
